@@ -1,0 +1,5 @@
+fastapi
+google-generativeai
+pyodbc
+python-dotenv
+uvicorn
